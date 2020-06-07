@@ -28,4 +28,4 @@ python process.py filter -i /path/to/sampleName.mako.sites.txt -o /path/to/filte
 ```
 
 # Files format
-see details in the Files format page.
+see details in the [Files format](https://github.com/jiadong324/Mako/wiki/Files-format) page.
