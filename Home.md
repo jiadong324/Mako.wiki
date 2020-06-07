@@ -19,7 +19,7 @@ Run SV discovery with Mako configuration file and default parameter settings.
 ```
 java -jar Mako.jar fa=/path/to/ref.fa bamCfg=/path/to/sampleName.mako.cfg
 ```
-see details of parameter selection in Best practice.
+see details of parameter selection in [Best practice](https://github.com/jiadong324/Mako/wiki/Best-practice).
 
 ##### Step 3: filter with CXS score (optional)
 ```
