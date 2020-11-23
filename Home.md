@@ -29,5 +29,5 @@ python ParseMako.py tovcf -m sampleName_mako_calls.txt -o sampleName_mako.vcf -r
 # Files format
 see details in the [Files format](https://github.com/jiadong324/Mako/wiki/Files-format) page.
 
-# Orthogonal validations
-see details in the [Validation]
+# Orthogonal validation
+see details in the [Validations](https://github.com/jiadong324/Mako/wiki/Validations) page.
