@@ -1,6 +1,18 @@
 ## General introductions
 In this study, we have done intensive experimental and computational validations as well as manual inspections of Mako CSVs from HG00733 (609 events). The experimental validation was done through PCR and Sanger sequencing. The computational validation contained ONT reads based VaPoR (https://github.com/mills-lab/vapor) validation and HiFi contigs based K-mer validation. The ONT reads and the latest HiFi contigs were obtained from Human Genome Structural Variant Consortium (HGSVC).
 
+## Data source
+**HG00733 haploid HiFi assembly**
+
+http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/HGSVC2/working/20200628_HHU_assembly-results_CCS_v12/assemblies/phased/
+
+**HG00733 Oxford Nanopore sequencing**
+
+http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/hgsv_sv_discovery/working/20181210_ONT_rebasecalled/
+
+## VaPoR validation
+Please refer to the VaPoR (https://github.com/mills-lab/vapor) GitHub repo.
+
 ## Kmer validation workflow
 <img src="https://github.com/jiadong324/Mako/blob/master/supports/validations/Kmer_workflow.png" alt="kmer_workflow" width="80%" height="80%" align=center/>
 
