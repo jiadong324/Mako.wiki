@@ -23,7 +23,7 @@ see details of parameter selection in [Best practice](https://github.com/jiadong
 
 ##### Step3: convert Mako raw output to VCF format
 ```
-python ParseMako.py makotovcf -m sampleName_mako_calls.txt -o sampleName_mako.vcf -r /path/to/ref.fa -s sampleName
+python ParseMako.py tovcf -m sampleName_mako_calls.txt -o sampleName_mako.vcf -r /path/to/ref.fa -s sampleName
 ```
 
 # Files format
