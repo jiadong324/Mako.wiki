@@ -8,23 +8,22 @@ Mako is currently designed for high-coverage (>=30X) short-read sequencing data.
 
 # Running Mako
 ##### Step 1: create Mako configuration file
-
+**Note**: The BAM file should under your working directory.
 ```
-python process.py config -b sample.bam -n 30000 -w ./working_dir/ -s sampleName
+python ParseMako.py config -b sample.bam -n 30000 -w ./working_dir/ -s sampleName -f /path/to/ref.fa.fai
 ```
 
 ##### Step 2: run detection
 
 Run SV discovery with Mako configuration file and default parameter settings.
 ```
-java -jar Mako.jar fa=/path/to/ref.fa bamCfg=/path/to/sampleName.mako.cfg
+java -jar Mako.jar -R /path/to/ref.fa -F /path/to/sampleName.mako.cfg
 ```
 see details of parameter selection in [Best practice](https://github.com/jiadong324/Mako/wiki/Best-practice).
 
-##### Step 3: filter with CXS score (optional)
+##### Step3: convert Mako raw output to VCF format
 ```
-# Filter with cxs>=4, and output in BED format 
-python process.py filter -i /path/to/sampleName.mako.sites.txt -o /path/to/filtered_output.bed -c 4 -f bed
+python ParseMako.py makotovcf -m sampleName_mako_calls.txt -o sampleName_mako.vcf -r /path/to/ref.fa -s sampleName
 ```
 
 # Files format
